@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/runner/work/lendable/lendable/scripts/backfill_miami.py", line 17, in <module>
+    z = zipfile.ZipFile(io.BytesIO(urllib.request.urlopen(urllib.request.Request(SDF, headers={"User-Agent": "Mozilla/5.0"}), timeout=300).read()))
+  File "/usr/lib/python3.14/zipfile/__init__.py", line 1471, in __init__
+    self._RealGetContents()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/zipfile/__init__.py", line 1538, in _RealGetContents
+    raise BadZipFile("File is not a zip file")
+zipfile.BadZipFile: File is not a zip file
+lenders attached: 490 buildings
+exit 1
